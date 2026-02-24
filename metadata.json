@@ -1,0 +1,9 @@
+{
+  "name": "MindGrow",
+  "description": "An AI-powered mental health and stress detection app for students featuring face analysis, habit tracking, and personalized wellness schedules.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
